@@ -1,0 +1,12 @@
+{
+  "idf.currentSetup": "C:\\esp\\v5.5.2\\esp-idf",
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\ALIENWARE\\Desktop\\Personal\\UNAL_9_SEM\\STR\\Led_intensity_control\\build"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  }
+}
