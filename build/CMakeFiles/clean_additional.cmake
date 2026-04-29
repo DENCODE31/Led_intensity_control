@@ -18,7 +18,7 @@ if("${CONFIG}" STREQUAL "" OR "${CONFIG}" STREQUAL "")
   "ldgen_libraries.in"
   "led_intensity_control.bin"
   "led_intensity_control.map"
-  "project_elf_src_esp32.c"
+  "project_elf_src_esp32c6.c"
   "x509_crt_bundle.S"
   )
 endif()
