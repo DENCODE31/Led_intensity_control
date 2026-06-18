@@ -5,3 +5,15 @@
 
 # Led intensity control
 Sistema de control PWM para LED RGB de ánodo común con ajuste de intensidad en pasos del 10% por pulsación controlado por 3 botones con debounce por software.
+
+
+---
+
+## Estado del proyecto
+
+**COMPLETADO** — Semestre 2026-1 cerrado.
+
+- Fecha cierre: 2026-06-18
+- Materia: STR (Sistemas Tiempo Real)
+- Entrega: aprobada
+- Estado código: funcional, archivado
